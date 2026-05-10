@@ -1,0 +1,46 @@
+{
+  "myjdownloader": {
+    "email": "your@email.com",
+    "password": "your_myjdownloader_password",
+    "device_name": "YOUR_DEVICE_NAME"
+  },
+  "pushover": {
+    "user_key": "YOUR_PUSHOVER_USER_KEY",
+    "api_token": "YOUR_PUSHOVER_API_TOKEN"
+  },
+  "tmdb_api_key": "YOUR_TMDB_API_KEY",
+  "tmdb_session_id": "YOUR_TMDB_SESSION_ID",
+  "tmdb_account_id": "YOUR_TMDB_ACCOUNT_ID",
+  "trakt_client_id": "",
+  "trakt_client_secret": "",
+  "trakt_access_token": "",
+  "trakt_refresh_token": "",
+  "trakt_watched_mode": "manual",
+  "real_debrid_api_key": "YOUR_REAL_DEBRID_API_KEY",
+  "jackett": {
+    "host": "http://localhost:9117",
+    "api_key": "YOUR_JACKETT_API_KEY"
+  },
+  "qbittorrent": {
+    "host": "http://localhost:8080",
+    "username": "YOUR_QB_USERNAME",
+    "password": "YOUR_QB_PASSWORD"
+  },
+  "quality_priority": {
+    "_help": "Quality order — higher = preferred",
+    "fallback_wait_minutes": 120,
+    "order": ["2160p", "1080p HDR", "1080p", "720p", "HDTV"]
+  },
+  "host_priority": {
+    "order": ["rapidgator", "nitroflare", "uploadgig", "other"]
+  },
+  "filter_foreign_releases": true,
+  "group_blacklist": [],
+  "search_for_days_after_airing": 3,
+  "not_found_alert_hours": 0,
+  "auto_sync_time": "00:01",
+  "app": {
+    "port": 8080,
+    "secret_key": "change_this_to_a_random_string"
+  }
+}

@@ -1,0 +1,40 @@
+# Personal data - never commit these
+data/*.json
+data/*.txt
+
+# Logs
+logs/
+
+# Jackett binary
+jackett/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Backups
+backups/
+
+# Secrets
+secret_key.txt
+config.json
+
+# Wallpapers (personal)
+static/wallpaper-*.jpg
+static/wallpaper-*.png
+
+# Virtual environments
+venv/
+env/
+.venv/

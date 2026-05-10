@@ -1,0 +1,14 @@
+{
+  "Show Name Here": {
+    "search_term": "Show Name",
+    "dest_base": "/Volumes/YOUR_DRIVE/TV/Show Name",
+    "group": "RBB"
+  },
+  "Another Show": {
+    "search_term": "Another Show",
+    "dest_base": "/Volumes/YOUR_DRIVE/TV/Another Show",
+    "group": "MeGusta",
+    "match_string": "HEVC",
+    "match_quality": "1080p"
+  }
+}
